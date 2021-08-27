@@ -1,3 +1,7 @@
-# The vision of KU polls web application    
+# About KU polls      
+KU polls is the web application for the make and collect survey that can answer the requirements of the KU community.
+
+## Link to other pages      
+  
 [Vision Statement](https://github.com/boom210232/ku-polls/wiki/Vision-Statement)           
 [Requirements](https://github.com/boom210232/ku-polls/wiki/Requirements)
