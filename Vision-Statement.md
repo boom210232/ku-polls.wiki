@@ -2,7 +2,7 @@
 
 ## Background     
      
-    Inside Kasetsart University, University staff and students usually use the survey to collect the data for planning or make any decision in an event, study planning, and ordinary/emergency management. 
+Inside Kasetsart University, University staff and students usually use the survey to collect the data for planning or make any decision in an event, study planning, and ordinary/emergency management. 
     Common of the survey answer is in the format of multiple-choice or in a short answer. The common choice of web applications that use in KU is google Forms and SurveyMonkey which have non-necessary and limitation features. Such as Google form which commonly uses worldwide but this application can't set the automatic time for open or close the forms that the user(survey owner) must do it manually.
 
 The baseline of this web application is SurveyMonkey which has a problem with free form limit, number of surveys, and number of who responds.         
