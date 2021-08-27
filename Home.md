@@ -1,1 +1,2 @@
-Welcome to the ku-polls wiki!
+#The vision of KU polls web application    
+[Vision Statement](https://github.com/boom210232/ku-polls/wiki/Vision-Statement)
