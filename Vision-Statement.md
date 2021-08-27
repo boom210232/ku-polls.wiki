@@ -9,9 +9,9 @@ The baseline of this web application is SurveyMonkey which has a problem with fr
 
 ## Vision       
 
-    This web application is made for the KU community. Who needs the poll that can specify the date with automatic to open and close the survey. The KU polls is a web application for make, collect and show the result of surveys. That has the advantage in free of charge and the featured answer the KU community's requirement, unlike Google form and SurveyMonkey. Our product focus on requirement especially KU community.          
+This web application is made for the KU community. Who needs the poll that can specify the date with automatic to open and close the survey. The KU polls is a web application for make, collect and show the result of surveys. That has the advantage in free of charge and the featured answer the KU community's requirement, unlike Google form and SurveyMonkey. Our product focus on requirement especially KU community.          
 
 ## Additional Detail         
       
-    The questionnaire can set the schedule for open and close any poll/survey. The survey will open for voting or modifying in the period that it open. At the before and after the time that the survey owner set it. The survey will not add or edit anymore. But anyway, web visitors still can read the question and results of the survey.
+The questionnaire can set the schedule for open and close any poll/survey. The survey will open for voting or modifying in the period that it open. At the before and after the time that the survey owner set it. The survey will not add or edit anymore. But anyway, web visitors still can read the question and results of the survey.
 
