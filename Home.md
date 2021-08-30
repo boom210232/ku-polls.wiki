@@ -4,5 +4,5 @@ KU polls is the web application for the make and collect survey that can answer 
 ## Link to other pages      
   
 [Vision Statement](https://github.com/boom210232/ku-polls/wiki/Vision-Statement)           
-[Requirements](https://github.com/boom210232/ku-polls/wiki/Requirements)
+[Requirements](https://github.com/boom210232/ku-polls/wiki/Requirements)         
 [Iteration 1]
