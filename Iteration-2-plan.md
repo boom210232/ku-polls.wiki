@@ -1,6 +1,6 @@
 # Goal
 
-[From Iteration 1](https://github.com/boom210232/ku-polls/wiki/Iteration-1-Plan) , We needed to add time schedule for open and close the poll , improved the page by adding more page navigation (i.e. error code 404 , show only allow polls that publisher available to votes) , and improve more security.        
+[From Iteration 1](https://github.com/boom210232/ku-polls/wiki/Iteration-1-Plan) , We needed to add time schedule for open and close the poll , improved the page by adding more page navigation (i.e. show only allow polls that publisher available to votes) , and improve more security.        
 
 # Features
 
