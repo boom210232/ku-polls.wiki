@@ -10,5 +10,6 @@
 
 
 # Acceptance Criteria
-1. 
-TBA.
+1. The web application must have authentication for the user that can log in, log out and make a new account.        
+2. Users can vote and edit their vote in period time and only 1 vote per poll per user.          
+3. User can see their previous vote in any polls that they already voted for.
