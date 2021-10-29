@@ -1,11 +1,14 @@
 # Goal
 
-[From Iteration 2](https://github.com/boom210232/ku-polls/wiki/Iteration-2-Plan)        
+[From Iteration 2](https://github.com/boom210232/ku-polls/wiki/Iteration-2-Plan), This iteration needs to improve more about user and authentication and vote and show result function access for each user.    
 
 # Features
-TBA.
+1. Only an authenticated user can submit a vote.    
+2. Anyone can view the list of polls or poll results.       
+3. A user can change vote on a poll, and a new vote replaces his old vote. The user can only change his vote during the voting period.      
+4. If a user selects a poll he already voted for, the User can see his/her previous vote result.     
 
 
 # Acceptance Criteria
-
+1. 
 TBA.
